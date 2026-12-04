@@ -17,9 +17,9 @@
     inputs.self.nixosModules.locale
     inputs.self.nixosModules.input-method
     inputs.self.nixosModules.firefox
-    inputs.self.nixosModules.firefox-overrides
+    # inputs.self.nixosModules.firefox-overrides
     inputs.self.nixosModules.chromium
-    inputs.self.nixosModules.chromium-overrides
+    # inputs.self.nixosModules.chromium-overrides
     inputs.self.nixosModules.samba
     inputs.self.nixosModules.docker
 
