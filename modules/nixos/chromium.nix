@@ -17,8 +17,6 @@
 
       "akimgimeeoiognljlfchpbkpfbmeapkh;https://clients2.google.com/service/update2/crx" # Google Arts & Culture
 
-      "kgcjekpmcjjogibpjebkhaanilehneje;https://clients2.google.com/service/update2/crx" # karakeep
-
       "nngceckbapebfimnlniiiahkandclblb;https://clients2.google.com/service/update2/crx" # Bitwarden
 
       "jplgfhpmjnbigmhklmmbgecoobifkmpa;https://clients2.google.com/service/update2/crx" # Proton VPN
@@ -27,8 +25,9 @@
 
       "pfnededegaaopdmhkdmcofjmoldfiped;https://clients2.google.com/service/update2/crx" # Proxy SwitchyOmega 3 (ZeroOmega)
 
-      "ophjlpahpchlmihnnnihgmmeilfjmjjc;https://clients2.google.com/service/update2/crx"
-      # Line
+      "ophjlpahpchlmihnnnihgmmeilfjmjjc;https://clients2.google.com/service/update2/crx" # Line
+
+      "ndcffcjojldagnchaahihkgbmfaghhnl;https://clients2.google.com/service/update2/crx" # YouTube Subtitle Blocker2
     ];
 
     # https://chromeenterprise.google/policies
